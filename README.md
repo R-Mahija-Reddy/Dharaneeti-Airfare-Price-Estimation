@@ -4,7 +4,7 @@
 
 ## Live Application
 
-**Try Dharaneeti here:** 
+**Try Dharaneeti here:**  
 https://dharaneeti.onrender.com/
 
 ## About the Project
@@ -58,6 +58,36 @@ Dharaneeti/
 └── .gitignore
 ```
 
+## Application Screenshots
+
+### 1. Dashboard
+
+<img width="1920" height="1080" alt="Screenshot (503)" src="https://github.com/user-attachments/assets/89be7d4c-51b6-4066-bd3a-214139572d31" />
+
+<img width="1920" height="1080" alt="Screenshot (504)" src="https://github.com/user-attachments/assets/bdcd69b6-5d84-43d6-aa18-c7a76027e935" />
+
+<img width="1920" height="1080" alt="Screenshot (505)" src="https://github.com/user-attachments/assets/86c86061-1af2-4b23-b996-4ae8cb4b9073" />
+
+<img width="1920" height="1080" alt="Screenshot (506)" src="https://github.com/user-attachments/assets/385fc84a-f0c5-47fc-a6c7-4f75457cbc4f" />
+
+
+### 2. Flight Price Prediction
+
+<img width="1920" height="1080" alt="Screenshot (507)" src="https://github.com/user-attachments/assets/719a1864-c18b-40a6-9a14-a44797874167" />
+
+### 3. Pricing Recommendation and Analysis
+
+<img width="1920" height="1080" alt="Screenshot (508)" src="https://github.com/user-attachments/assets/0bc410f1-417c-4f7b-adb0-39d7adbffa80" />
+
+### 4. My Flights – What-if Revenue Calculator
+
+<img width="1920" height="1080" alt="Screenshot (509)" src="https://github.com/user-attachments/assets/643bfcb5-8336-4d31-a496-80cde2a82ecf" />
+
+### 5. Saved Flight Scenarios
+
+<img width="1920" height="1080" alt="Screenshot (510)" src="https://github.com/user-attachments/assets/bd87e98b-bc6a-43a6-9af7-749fcb50d1fd" />
+
+
 ## Future Scope
 
 - Integration with live airfare data sources.
@@ -67,11 +97,10 @@ Dharaneeti/
 
 ## Developed By
 
-**R. Mahija Reddy**
-**M. Prachitha**
-**Zainab Begum**
+**R. Mahija Reddy**  
+**M. Prachitha**  
+**Zainab Begum**  
 **G. Bhavya Sree**
-
 
 Academic Machine Learning and Web Development Project.
 
